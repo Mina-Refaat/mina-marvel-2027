@@ -1,0 +1,3 @@
+- الموسيقى الخلفية: `05._Ana_Tajik.mp3`
+- الأغنية الجديدة (أضفها بالاسم ده بالظبط): `Mina_Marvel_New_Year_2027.mp3`
+- فويس مينا: `marvolti-message.mp3`

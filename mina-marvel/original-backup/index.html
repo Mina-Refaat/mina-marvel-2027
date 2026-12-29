@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b18" />
+  <meta name="description" content="A little universe made with love." />
+  <title>MARVOLTI — Your Little Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#intro" aria-label="البداية">M<span>♡</span>M</a>
+    <div class="progress-wrap"><div class="progress"><span id="progressBar"></span></div><small id="progressText">01 / 07</small></div>
+    <button class="sound-toggle" id="soundToggle" aria-label="تشغيل أو إيقاف الموسيقى">♫</button>
+  </header>
+
+  <nav class="side-dots" aria-label="التنقل بين الفصول">
+    <a href="#intro" class="active" aria-label="البداية"></a><a href="#story" aria-label="حكايتنا"></a>
+    <a href="#gallery" aria-label="معرض الصور"></a><a href="#letters" aria-label="رسائل"></a>
+    <a href="#voice" aria-label="رسالة صوتية"></a><a href="#dreams" aria-label="أحلامنا"></a>
+    <a href="#final" aria-label="النهاية"></a>
+  </nav>
+
+  <main id="journey">
+    <section class="chapter hero" id="intro" data-chapter="01">
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <p class="eyebrow reveal">A WORLD MADE FOR YOU</p>
+      <h1 class="hero-title reveal">أهلًا بيكي في<br><span>عالمك يا مارڤولتي</span></h1>
+      <p class="lead reveal">وسط كل الحكايات… فيه حكاية واحدة تستحق عالم لوحدها.</p>
+      <a class="primary-btn next-link reveal" href="#story">افتحي عالمك <span>↓</span></a>
+      <p class="tiny-note reveal">خدي وقتك… كل تفصيلة هنا معمولة علشانك.</p>
+    </section>
+
+    <section class="chapter" id="story" data-chapter="02">
+      <div class="chapter-inner">
+        <p class="eyebrow">CHAPTER 02 · OUR STORY</p>
+        <h2>حكايتنا… <em>بالتفاصيل الصغيرة</em></h2>
+        <p class="section-intro">فيه تواريخ بتعدّي، وفيه تواريخ بتفضل عايشة جوانا.</p>
+        <div class="timeline" id="timeline">
+          <article class="memory"><span class="memory-date">02 SEP 2025</span><h3>أول مرة شوفتك</h3><p>هنا بدأت حكاية مكنتش أعرف إنها هتبقى غالية بالشكل ده.</p></article>
+          <article class="memory"><span class="memory-date">31 MAR</span><h3>بداية الكلام</h3><p>تفصيلة صغيرة اتحولت لحاجة كبيرة في قلبي.</p></article>
+          <article class="memory"><span class="memory-date">11 APR</span><h3>كلمة مستحيل أنساها</h3><p>في لحظات بتفضل محفورة جوانا مهما عدى الوقت.</p></article>
+        </div>
+        <p class="edit-hint">التواريخ والكلام هنا أمثلة قابلة للتعديل من ملف app.js.</p>
+      </div>
+      <a class="chapter-next" href="#gallery">كمّلي الحكاية <span>↓</span></a>
+    </section>
+
+    <section class="chapter gallery-chapter" id="gallery" data-chapter="03">
+      <div class="chapter-inner">
+        <p class="eyebrow">CHAPTER 03 · LITTLE MOMENTS</p>
+        <h2>تفاصيل بحبها <em>فيكي</em></h2>
+        <p class="section-intro">كل صورة حكاية… وكل حكاية ليها مكان.</p>
+        <div class="photo-grid" id="photoGrid">
+          <div class="photo-placeholder"><span>صورتك الأولى هنا</span><small>assets/photos/photo-01.jpg</small></div>
+          <div class="photo-placeholder"><span>ذكرى حلوة هنا</span><small>assets/photos/photo-02.jpg</small></div>
+          <div class="photo-placeholder"><span>ابتسامتك هنا</span><small>assets/photos/photo-03.jpg</small></div>
+          <div class="photo-placeholder"><span>لحظة مميزة هنا</span><small>assets/photos/photo-04.jpg</small></div>
+        </div>
+        <p class="edit-hint">ضيف صورك داخل assets/photos واكتب أسماءها في app.js.</p>
+      </div>
+      <a class="chapter-next" href="#letters">لسه فيه أكتر <span>↓</span></a>
+    </section>
+
+    <section class="chapter letters-chapter" id="letters" data-chapter="04">
+      <div class="chapter-inner">
+        <p class="eyebrow">CHAPTER 04 · OPEN WHEN</p>
+        <h2>ظروف صغيرة… <em>لكل وقت</em></h2>
+        <p class="section-intro">اختاري ظرف وافتحيه في الوقت اللي يشبهه.</p>
+        <div class="letter-grid">
+          <button class="letter" data-letter="sad"><span>♡</span><b>لما تكوني زعلانة</b><small>افتحي الرسالة</small></button>
+          <button class="letter" data-letter="miss"><span>✉</span><b>لما تفتقديني</b><small>افتحي الرسالة</small></button>
+          <button class="letter" data-letter="happy"><span>✧</span><b>لما تكوني مبسوطة</b><small>افتحي الرسالة</small></button>
+          <button class="letter" data-letter="doubt"><span>∞</span><b>لما تنسي قد إيه إنتِ مميزة</b><small>افتحي الرسالة</small></button>
+        </div>
+      </div>
+      <a class="chapter-next" href="#voice">اسمعي اللي جاي <span>↓</span></a>
+    </section>
+
+    <section class="chapter voice-chapter" id="voice" data-chapter="05">
+      <div class="chapter-inner narrow">
+        <p class="eyebrow">CHAPTER 05 · A VOICE NOTE</p>
+        <div class="sound-orbit">♫</div>
+        <h2>المرة دي… <em>هتسمعي صوتي</em></h2>
+        <p class="section-intro">في كلام الكتابة ساعات مبتعرفش توصّله… عشان كده سيبتلك صوتي.</p>
+        <audio id="voiceNote" controls preload="none">
+          <source src="assets/audio/marvolti-message.mp3" type="audio/mpeg">
+          المتصفح لا يدعم تشغيل الصوت.
+        </audio>
+        <p class="edit-hint">حط تسجيلك باسم marvolti-message.mp3 داخل assets/audio.</p>
+      </div>
+      <a class="chapter-next" href="#dreams">نحلم سوا <span>↓</span></a>
+    </section>
+
+    <section class="chapter dreams-chapter" id="dreams" data-chapter="06">
+      <div class="chapter-inner">
+        <p class="eyebrow">CHAPTER 06 · LITTLE DREAMS</p>
+        <h2>لسه في <em>حاجات كتير جاية</em></h2>
+        <p class="section-intro">مش لازم كل الأحلام تتحقق النهارده… المهم نفضل نحلم.</p>
+        <div class="dream-cards">
+          <article><span>✦</span><h3>أماكن جديدة</h3><p>أماكن نفسنا نشوفها ونفتكر تفاصيلها سوا.</p></article>
+          <article><span>☾</span><h3>ليالي هادية</h3><p>وقت بسيط من غير دوشة الدنيا.</p></article>
+          <article><span>♡</span><h3>ذكريات أكتر</h3><p>صور وحكايات نضيفها لعالمنا مع الوقت.</p></article>
+        </div>
+      </div>
+      <a class="chapter-next" href="#final">آخر باب مستنيكي <span>↓</span></a>
+    </section>
+
+    <section class="chapter final-chapter" id="final" data-chapter="07">
+      <div class="final-heart">♥</div>
+      <p class="eyebrow">THE LAST LITTLE SURPRISE</p>
+      <h2>ولو هقولك حاجة أخيرة…</h2>
+      <p class="final-message">وجودك في الحكاية دي خلّى ليها معنى مختلف. أتمنى كل مرة ترجعي فيها للعالم ده تفتكري إن فيه حد اهتم يعمل كل تفصيلة فيه علشان يرسم على وشك ابتسامة.</p>
+      <p class="signature">من قلبي… ليكي إنتِ ❤️</p>
+      <button class="primary-btn" id="replayBtn">نبدأ الرحلة من الأول ↺</button>
+      <p class="tiny-note">Made with love · MARVOLTI</p>
+    </section>
+  </main>
+
+  <div class="modal" id="letterModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="إغلاق">×</button>
+      <p class="eyebrow">A LITTLE LETTER FOR YOU</p>
+      <h2 id="modalTitle">رسالة ليكي</h2>
+      <p id="modalText"></p>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

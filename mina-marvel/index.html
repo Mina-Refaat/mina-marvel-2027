@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030916">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Mina &amp; Marvel</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23f4d99e'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/scenes/harbour-p.webp" as="image" media="(orientation: portrait)">
+  <link rel="preload" href="assets/scenes/harbour-l.webp" as="image" media="(orientation: landscape)">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="backdrop" aria-hidden="true"></div>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <span class="brand" dir="ltr">M <span>♥</span> M</span>
+    <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+    <small id="count" dir="ltr"></small>
+    <div class="player" role="group" aria-label="موسيقى الخلفية">
+      <small id="song" aria-live="polite"></small>
+      <input id="vol" type="range" min="0" max="100" value="60" aria-label="مستوى الصوت">
+      <button id="play" type="button" aria-label="تشغيل الموسيقى">♫</button>
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+  <nav class="pager" aria-label="التنقل بين الفصول">
+    <button id="back" type="button">→ رجوع</button>
+    <button id="next" type="button">التالي ←</button>
+  </nav>
+  <noscript>الموقع محتاج JavaScript.</noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/lyrics.js"></script>
+  <script src="js/core/time.js"></script>
+  <script src="js/core/text.js"></script>
+  <script src="js/core/music.js"></script>
+  <script src="js/core/scene.js"></script>
+  <script src="js/core/art.js"></script>
+  <script src="js/core/app.js"></script>
+  <script src="js/core/player.js"></script>
+  <script src="js/chapters/story.js"></script>
+  <script src="js/chapters/games.js"></script>
+  <script src="js/chapters/newyear.js"></script>
+  <script src="js/chapters/song.js"></script>
+  <script src="js/chapters/voice.js"></script>
+  <script>App.init();</script>
+</body>
+</html>

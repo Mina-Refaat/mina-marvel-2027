@@ -1,0 +1,10 @@
+{
+  "name": "mina-marvel",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server/voice-server.js",
+    "test": "node --test tests/unit.test.js",
+    "build:static": "node tools/build-static.js"
+  }
+}
